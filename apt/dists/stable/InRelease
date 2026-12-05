@@ -5,35 +5,35 @@ Origin: OpenOMEN
 Label: OpenOMEN
 Suite: stable
 Codename: stable
-Date: Thu, 26 Nov 2026 11:04:25 UTC
+Date: Sat, 05 Dec 2026 16:45:58 UTC
 Architectures: amd64
 Components: main
 Description: OpenOMEN APT repository
 MD5Sum:
- 9eef355b39c15d7e0f07528a0261ec61 414 main/binary-amd64/Packages
- 96c8d0b116c8b7efd92008b596754bc9 321 main/binary-amd64/Packages.gz
+ dcd6acb874451889e8d359d5b2f8baf8 414 main/binary-amd64/Packages
+ c66837abce379092f8624def8334a1c0 321 main/binary-amd64/Packages.gz
  0b8fce76818495d3186449bb9492b43f 122 main/binary-amd64/Release
 SHA1:
- 7bb92322d6ed1f254e422cf6da4acd6a702f3fa2 414 main/binary-amd64/Packages
- 763fa87209e955e29a96b5604e51ff3b9eab299a 321 main/binary-amd64/Packages.gz
+ 4c599609d700fd3438ebc1062539622bdda1e350 414 main/binary-amd64/Packages
+ 552c571e269ef287abcaa743a29f891a32629124 321 main/binary-amd64/Packages.gz
  92dccab1286a85beb5c129988522b63390e67104 122 main/binary-amd64/Release
 SHA256:
- 73e3b28d4f28e401067629013bdaea285c0e630a09232002aa773115dcd72e53 414 main/binary-amd64/Packages
- e87ad866291f12f353ca1b7a25ce6a93cabaf2957a474a6679ccd9fcc2b5d900 321 main/binary-amd64/Packages.gz
+ b0bc1104caf6020b855760c772047d6925ee87da334495c18281fb14beb483fc 414 main/binary-amd64/Packages
+ 57864e5322639f0d97f301a9b0f1513a930bedded2a5d84fddeb5146394c05f6 321 main/binary-amd64/Packages.gz
  33cc70b6ef1d5ee1a19b08fb34477e9b8f08de5590612c267cd768f5aadf1c10 122 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEoByfocd6o8FqawdYZHRxind3uPEFAmsIEjkACgkQZHRxind3
-uPGHNA/6Av4Wg4ASdPUY6xJrSlm0t39KvuCL6xgY6PTnlWkaVNTcO9vMBA3HqVNF
-8IZd3XDdTRsM0SplEhS4EEiq5TpZF9cvS6HzEkA1rdfp3X1aDKx1+0u5JBnL6tO2
-Ostbruiqu63AiEbI/4rQJLEIYIFFNCWU+pZDb5ZEi7AvEi44VhLyvFV+PGvixnbo
-WlpnJvOQJ2fR7gYo6Zollr9MWRkSnkI2ChLKTjm8TAK9ccPBgM+YETdj0kNnjltn
-6OV3CIvIZ5SXk4MaJaABn9Su2ZH2PCpe4jO/pN/ECoX4CRDNr6BAyTIwuLAYYYlp
-aQE8cJz+IQSzNMszsWeGGwMABz4eOTq8a5DhQekxSr5JxE8M6oXUqd+iy+0oJsyp
-u3pWAc4cy2KYssWyQWJOBD5A5i2fvYCaL0Y50DayDIpwUmAhF4PlgnDpIYW0EPf7
-kOLsRxXUm86bBdQgJCckTamM3fkzpiTj9mNxayRsC2BkhygULqDEbQXgN/YHQ1Hv
-eNb6XoxR4UM7qeDK9zZLagKI6vjh1uba/5K5GRQvl+EcMmRDZGhVg3dL9j1t4rxA
-a0UPJ8nqtPzpvGGQZPRhroT3PsO6WMR7Wd/jGA51Tv8e5cZX4ZkWok3owARNHA5e
-9BI9lO5dAmjGHmnhuu34A1Qe8SkLoZVkqih7/aX9s7Juzu2hOVo=
-=Hr9V
+iQIzBAEBCgAdFiEEoByfocd6o8FqawdYZHRxind3uPEFAmsUP8YACgkQZHRxind3
+uPGdHA//Z6MMSyPHxv6j3LPU0/WIzcmsTaPPZV0kdxp5ClUsgAQaEPwJeT8rWxW0
+oHpt9RaVqKYko3kSD51Ck5VjnAQI/uVr7srf8AYuk/1MJ8kyX5xWfWj9z02sYTw7
+DAgTa8qOj82Zj5utl4YypW8QZDF+21tA2f4P+IFBK2UJuRT/jjW477nl/tpD/OW/
+UyiQnw9+CAolaZz5QFCqA1mRSRfkSMJzWR+dV9f6zQKHbCcHgUWNOQvNx6qhJW58
+beGczlrEoSfRrmLETcKQk87gKX4qp6o37rG3DDntYLJ7bIbnFbvQEZb6iZsAIg6+
+ISKILanbxA4ah5BsUGW9VXp9+ruG0VaaNIsgU5TQiK2vF23aZFEcNAtdmBFW37qS
+dty1AIIAlTQfrQaN5tXkBGoq7JHSBdcsVYNsCHcOuXC0qSoc+wikQOjAwR5Boz6n
+ZYHEgsuM2+CMebABZUETaB6Ee2Z1prdR15RqgOCcTDMgFug5KEM3ah1jBhc1Pkja
+Pc77UslB01reQ7ObTUtb/p3kXBctKF1HAWtlUotDhEXHLxm3D8YEYZcC9MJccf2x
+dd+dxRTJGVmKIDL4I2WJlS8jDBle2tEX0nwEJ4pZMX9NpbEbDv+SjvdkN5uOflsq
+EUjPg9N3Lq98Lr0JPx3fI1JAT9vSTYoKuxbrigNzg8rT3iNyoSg=
+=sKTQ
 -----END PGP SIGNATURE-----

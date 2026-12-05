@@ -1,13 +1,13 @@
 Package: openomen
-Version: 0.5.3
+Version: 0.5.4
 Architecture: amd64
 Maintainer: OpenOMEN
 Priority: optional
 Section: utils
-Filename: pool/main/o/openomen/openomen_0.5.3_amd64.deb
-Size: 23588584
-SHA256: 722631962575f6da882c06e6882e7bbed30b16905f46032e2ebddccaf7f49ce0
-SHA1: 6cb9a9004346208854a05705dc45a3ba08aa901c
-MD5sum: 093df43baa46b8b7316bd3fd5d81d2c9
+Filename: pool/main/o/openomen/openomen_0.5.4_amd64.deb
+Size: 23596272
+SHA256: 014de7c5f916000918322c10c147e8d233869ba8011b7e8df5e99d565b86cd1f
+SHA1: 3f070250ed93afddf6979a34b72bc343ce01e4e9
+MD5sum: 9b4a0e08898b00a15c9c07c490d537dd
 Description: Unofficial driver and daemon for HP OMEN hardware on Linux.
 
