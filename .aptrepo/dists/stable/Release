@@ -2,19 +2,19 @@ Origin: OpenOMEN
 Label: OpenOMEN
 Suite: stable
 Codename: stable
-Date: Sat, 05 Dec 2026 16:45:58 UTC
+Date: Mon, 07 Dec 2026 17:50:40 UTC
 Architectures: amd64
 Components: main
 Description: OpenOMEN APT repository
 MD5Sum:
- dcd6acb874451889e8d359d5b2f8baf8 414 main/binary-amd64/Packages
- c66837abce379092f8624def8334a1c0 321 main/binary-amd64/Packages.gz
+ fb8645dd8e8c7e6e2d7401de812319cf 1077 main/binary-amd64/Packages
+ b79dec87173e590a7158f801a81ec88c 601 main/binary-amd64/Packages.gz
  0b8fce76818495d3186449bb9492b43f 122 main/binary-amd64/Release
 SHA1:
- 4c599609d700fd3438ebc1062539622bdda1e350 414 main/binary-amd64/Packages
- 552c571e269ef287abcaa743a29f891a32629124 321 main/binary-amd64/Packages.gz
+ c5af2b1765ffe39a59b440618091f2c781e6aed5 1077 main/binary-amd64/Packages
+ 87f5d3d68839ae08b3a5ff91bc1fdb6aae9fbf81 601 main/binary-amd64/Packages.gz
  92dccab1286a85beb5c129988522b63390e67104 122 main/binary-amd64/Release
 SHA256:
- b0bc1104caf6020b855760c772047d6925ee87da334495c18281fb14beb483fc 414 main/binary-amd64/Packages
- 57864e5322639f0d97f301a9b0f1513a930bedded2a5d84fddeb5146394c05f6 321 main/binary-amd64/Packages.gz
+ a5a4be6b1cffef7712d91a8c1f77681348fae52646308522ba5ef2805da73825 1077 main/binary-amd64/Packages
+ 08a41ba50717aa45fb92fa268757b0e4c5adf32006f13eaa5044e35e6dd802ab 601 main/binary-amd64/Packages.gz
  33cc70b6ef1d5ee1a19b08fb34477e9b8f08de5590612c267cd768f5aadf1c10 122 main/binary-amd64/Release
