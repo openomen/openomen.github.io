@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Chakra+Petch:wght@600;700&family=Martian+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css?v=0.6.0-2" />
 
     <!-- Meta tags for google, discord and more -->
     <meta name="description"
@@ -80,11 +80,11 @@
                 <p class="section-note">Open OpenOMEN from your app menu. It runs as your normal user and asks for your password when you change a setting. Keyboard lighting works on laptops whose driver supports it.</p>
                 <div class="shots">
                     <figure>
-                        <img src="assets/screenshots/overview.png" alt="Overview page with CPU and GPU temperatures, fan speeds and the current profile" width="1160" height="660" loading="lazy" />
+                        <a href="assets/screenshots/overview.png" target="_blank"><img src="assets/screenshots/overview.png" alt="Overview page with CPU and GPU temperatures, fan speeds and the current profile" width="1160" height="660" loading="lazy" /></a>
                         <figcaption>Overview: temperatures, fan speeds and your current profile. The Keyboard page handles lighting, and the System page shows what works on your laptop.</figcaption>
                     </figure>
                     <figure>
-                        <img src="assets/screenshots/performance.png" alt="Performance page with fan speeds and the Gaming, Balanced and Quiet profiles" width="1160" height="660" loading="lazy" />
+                        <a href="assets/screenshots/performance.png" target="_blank"><img src="assets/screenshots/performance.png" alt="Performance page with fan speeds and the Gaming, Balanced and Quiet profiles" width="1160" height="660" loading="lazy" /></a>
                         <figcaption>Performance: Gaming, Balanced and Quiet profiles, or set power mode and fan mode on their own.</figcaption>
                     </figure>
                 </div>
@@ -94,7 +94,7 @@
         <section class="band" id="commands">
             <div class="wrap">
                 <h2>Or do it all from the terminal.</h2>
-                <div>
+                <div class="command-grid">
             <div class="command">
                 <h3>Fan control</h3>
                 <div class="command-body">
@@ -147,46 +147,39 @@
         </section>
 
         <section class="wrap install" id="install">
-            <div class="install-intro">
-                <h2>Install it your way.</h2>
-                <p>The desktop app and the command line tool each work on their own. Install one or both.</p>
-                <div class="links">
-                    <a class="strong-link" href="https://github.com/openomen/openomen#quick-start" target="_blank" rel="noopener">Open the install guide</a>
-                    <a class="strong-link" href="https://github.com/openomen/openomen/releases" target="_blank" rel="noopener">All releases</a>
+            <h2>Install it your way.</h2>
+            <p class="section-note">Pick how you want it, then paste into a terminal. The desktop app and the command line tool each work on their own.</p>
+            <div class="installer">
+                <div class="tabs" aria-label="Install method"></div>
+                <div class="panel" id="install-desktop">
+                    <h3>Desktop app</h3>
+                    <p>The OpenOMEN app, added to your app menu.</p>
+                    <div class="codebox"><pre>curl -fsSL https://raw.githubusercontent.com/openomen/openomen/main/install.sh | sudo bash -s -- --desktop</pre></div>
                 </div>
-            </div>
-            <ol class="steps">
-                <li>
-                    <span class="step-num">1</span>
-                    <div class="step-body"><div class="step-title">Install the desktop app</div>
-<pre>curl -fsSL https://raw.githubusercontent.com/openomen/openomen/main/install.sh | sudo bash -s -- --desktop</pre></div>
-                </li>
-                <li>
-                    <span class="step-num">2</span>
-                    <div class="step-body"><div class="step-title">Or the command line tool</div>
-<pre>curl -fsSL https://raw.githubusercontent.com/openomen/openomen/main/install.sh | sudo bash</pre></div>
-                </li>
-                <li>
-                    <span class="step-num">3</span>
-                    <div class="step-body"><div class="step-title">Check what your laptop supports</div>
-                    <div class="step-hint">With the command line tool, or on the app's System page.</div>
-<pre>openomen doctor</pre></div>
-                </li>
-            </ol>
-            <div class="install-more">
-                <div>
-                    <h3>Debian and Ubuntu (APT, amd64)</h3>
-<pre>sudo install -d -m 755 /etc/apt/keyrings
+                <div class="panel" id="install-cli">
+                    <h3>Command line</h3>
+                    <p>The openomen tool, installed to /usr/local/bin.</p>
+                    <div class="codebox"><pre>curl -fsSL https://raw.githubusercontent.com/openomen/openomen/main/install.sh | sudo bash</pre></div>
+                </div>
+                <div class="panel" id="install-apt">
+                    <h3>Debian / Ubuntu</h3>
+                    <p>APT repository for amd64. Updates arrive with the rest of your system.</p>
+                    <div class="codebox"><pre>sudo install -d -m 755 /etc/apt/keyrings
 curl -fsSL https://openomen.github.io/apt/openomen-archive.asc | sudo gpg --dearmor -o /etc/apt/keyrings/openomen.gpg > /dev/null
 echo "deb [arch=amd64 signed-by=/etc/apt/keyrings/openomen.gpg] https://openomen.github.io/apt stable main" | sudo tee /etc/apt/sources.list.d/openomen.list > /dev/null
 sudo apt update
-sudo apt install openomen-desktop openomen</pre>
+sudo apt install openomen-desktop openomen</pre></div>
                 </div>
-                <div>
+                <div class="panel" id="install-nixos">
                     <h3>NixOS</h3>
-                    <p>The prebuilt app can't run on NixOS as it is. Run it from a clone of the repository:</p>
-<pre>nix-shell --run ./openomen-desktop</pre>
+                    <p>The prebuilt app can't run on NixOS as it is. Run this from a clone of the repository.</p>
+                    <div class="codebox"><pre>nix-shell --run ./openomen-desktop</pre></div>
                 </div>
+            </div>
+            <p class="after-install">Then run <code class="cmd">openomen doctor</code> or open the app's System page to see what your laptop supports.</p>
+            <div class="links">
+                <a class="strong-link" href="https://github.com/openomen/openomen#quick-start" target="_blank" rel="noopener">Open the install guide</a>
+                <a class="strong-link" href="https://github.com/openomen/openomen/releases" target="_blank" rel="noopener">All releases</a>
             </div>
         </section>
 
@@ -338,6 +331,71 @@ sudo apt install openomen-desktop openomen</pre>
             });
             document.addEventListener('keydown', function (e) {
                 if (e.key === 'Escape') { setOpen(false); btn.focus(); }
+            });
+        })();
+    </script>
+
+    <script>
+        (function () {
+            var box = document.querySelector('.installer');
+            var list = box.querySelector('.tabs');
+            var panels = box.querySelectorAll('.panel');
+            var tabs = [];
+            function select(i) {
+                tabs.forEach(function (tab, n) {
+                    tab.setAttribute('aria-pressed', n === i ? 'true' : 'false');
+                    panels[n].hidden = n !== i;
+                });
+            }
+            panels.forEach(function (panel, i) {
+                var title = panel.querySelector('h3');
+                var tab = document.createElement('button');
+                tab.type = 'button';
+                tab.textContent = title.textContent;
+                tab.addEventListener('click', function () { select(i); });
+                list.appendChild(tab);
+                tabs.push(tab);
+                title.hidden = true;
+
+                if (!navigator.clipboard) return;
+                var copy = document.createElement('button');
+                copy.type = 'button';
+                copy.className = 'copy';
+                copy.textContent = 'Copy';
+                copy.addEventListener('click', function () {
+                    navigator.clipboard.writeText(panel.querySelector('pre').textContent).then(function () {
+                        copy.textContent = 'Copied';
+                        setTimeout(function () { copy.textContent = 'Copy'; }, 1500);
+                    }, function () { copy.textContent = 'Select and copy'; });
+                });
+                panel.querySelector('.codebox').appendChild(copy);
+            });
+            select(0);
+        })();
+    </script>
+
+    <dialog class="lightbox" aria-label="Screenshot">
+        <button type="button" class="lightbox-close" aria-label="Close">&times;</button>
+        <img src="data:," alt="" />
+    </dialog>
+
+    <script>
+        (function () {
+            var box = document.querySelector('.lightbox');
+            if (!box.showModal) return;
+            var img = box.querySelector('img');
+            document.querySelectorAll('.shots a').forEach(function (link) {
+                link.addEventListener('click', function (e) {
+                    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+                    e.preventDefault();
+                    img.src = link.href;
+                    img.alt = link.querySelector('img').alt;
+                    box.showModal();
+                });
+            });
+            // The X, or a click on the backdrop, closes; Escape is built in
+            box.addEventListener('click', function (e) {
+                if (e.target !== img) box.close();
             });
         })();
     </script>
