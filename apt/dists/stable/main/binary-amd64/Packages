@@ -1,28 +1,28 @@
 Package: openomen
-Version: 0.6.1
+Version: 0.6.2
 Architecture: amd64
 Maintainer: OpenOMEN
 Priority: optional
 Section: utils
-Filename: pool/main/o/openomen/openomen_0.6.1_amd64.deb
-Size: 23603534
-SHA256: 7a92622a91f7350178cc11548a23844b3a84e1aedec903d69a25cbc3d809be1b
-SHA1: 2bbd353f448a13a5c18122bfcd63f0f16431a9b3
-MD5sum: 74bddb5659bdc7790725df19d04168a0
+Filename: pool/main/o/openomen/openomen_0.6.2_amd64.deb
+Size: 23602208
+SHA256: 117cf1b09856fc5b5c5cb18609c7b4ddf781f0074fa6b4f6976342da3bbd8cd5
+SHA1: ded75f5074886637b4c0fec27a47a8fa2312c2d9
+MD5sum: 1f261578ca43f4ee50cbbdd7018b2fe4
 Description: Unofficial driver and daemon for HP OMEN hardware on Linux.
 
 Package: openomen-desktop
-Version: 0.6.1
+Version: 0.6.2
 Architecture: amd64
 Maintainer: OpenOMEN
 Depends: pkexec | policykit-1, libgl1, libegl1, libfontconfig1, libxkbcommon0, libxkbcommon-x11-0, libdbus-1-3
 Priority: optional
 Section: utils
-Filename: pool/main/o/openomen-desktop/openomen-desktop_0.6.1_amd64.deb
-Size: 82860282
-SHA256: 335ebd4f1ce553ba6dc74a78546eddf7f2814a17ce3b95e67d84bd346021f2db
-SHA1: bffc366599e40b8a15d5e1b2f470f2e02b3a2f66
-MD5sum: 34302a881118132f4b932a4fc8264c2c
+Filename: pool/main/o/openomen-desktop/openomen-desktop_0.6.2_amd64.deb
+Size: 82861888
+SHA256: ad772351a6f694a33c4f9b5159b23b2ed25d39240391e27852daac3f5a3a566b
+SHA1: c1bfaf7dc5dca0db0118c792f397deb99311d90b
+MD5sum: 09cda43963ad98ce3af2fb1bbccc9133
 Description: Desktop app for HP OMEN and Victus laptops.
  Control fans, power modes and keyboard lighting on HP OMEN and Victus
  laptops. Unofficial; works with the hp-wmi kernel driver.
